@@ -303,7 +303,7 @@ export default function Home() {
                     <div className="bg-red-800 p-8 rounded-xl bg-[url('/images/overlay.png')]
                bg-cover bg-center bg-blend-overlay">
                         <h2 className="text-3xl font-bold text-center uppercase text-school-secondary mb-8">
-                            Topper of the Years 2024 to 2025
+                            Topper of the Year 2025 to 2026
                         </h2>
                         <div className="max-w-6xl mx-auto grid sm:grid-cols-2 md:grid-cols-3 gap-10">
                             {toppers.map((t, i) => (
