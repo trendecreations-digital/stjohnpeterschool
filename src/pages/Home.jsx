@@ -196,9 +196,10 @@ export default function Home() {
                     <div className="flex justify-center items-center">
                         <img
                             loading={"lazy"}
-                            src="/images/home/12.png"
-                            alt="Infrastructure"
-                            className="max-h-72 md:max-h-[520px] w-full"
+                            src="/images/home/primary-letters.webp"
+                            alt="Children learning with colourful alphabet letters"
+                            width="1080" height="720"
+                            className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tr-[4rem] rounded-bl-[4rem] rounded-2xl"
                         />
                     </div>
                 </div>
@@ -220,9 +221,10 @@ export default function Home() {
                     <div className="flex justify-center items-center">
                         <img
                             loading={"lazy"}
-                            src="/images/home/11.png"
-                            alt="Infrastructure"
-                            className="max-h-72 md:max-h-[480px] w-full"
+                            src="/images/home/secondary-students.webp"
+                            alt="Four secondary students with textbooks"
+                            width="1080" height="720"
+                            className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tl-[4rem] rounded-br-[4rem] rounded-2xl"
                         />
                     </div>
                 </div>
