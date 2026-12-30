@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import { Button } from "../components/ui/button.jsx";
-import students from "../../public/images/girl.avif";
 import {Link} from "react-router-dom";
 import { FloatingWhatsApp } from 'react-floating-whatsapp';
 
@@ -62,46 +61,43 @@ export default function Home() {
                 notificationDelay={5}
             />
             {/* Hero Section */}
-            <section
-                className="relative h-[90vh] bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        'linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url("/images/banner.avif")',
-                }}
-            >
-                <div
-                    className="absolute inset-0 flex items-end md:items-center justify-around text-center text-white px-6 pb-8 md:pb-0">
-
-                    <div className="hidden md:flex items-end h-full">
-                        <img
-                            src={students}
-                            alt="students"
-                            loading="lazy"
-                            className="max-h-[100%] w-auto max-w-2xl object-contain"
-                        />
-                    </div>
-
-                    {/* Text Content */}
-                    <div className="max-w-2xl">
-                        <h1 className="text-5xl md:text-6xl font-semibold uppercase">
-                            Inspiring Minds,
-                            <br/> Shaping Futures
-                        </h1>
-
-                        <p className="mt-4 text-lg text-gray-100">
-                            We foster a vibrant learning community where students excel
-                            academically and personally, preparing them for a bright future.
-                        </p>
-
-                        <Link to="/contact">
-                            <Button
-                                className="mt-8 bg-red-800 text-gray-50 px-6 py-3 text-xl font-bold rounded-lg shadow hover:text-yellow-500 transition"
-                            >
-                                Enroll Now
-                            </Button>
-                        </Link>
-                    </div>
-                </div>
+            <section className="paint-day" aria-label="School admissions">
+                <style>{`
+.paint-day{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;background:linear-gradient(115deg,#fffbf1 28%,#fff0cd);color:#152949}
+.paint-day article{position:relative;z-index:1;margin:5vw 0 5vw 6%;width:39%}
+.paint-day small{font:bold clamp(12px,1vw,18px) Arial,sans-serif;letter-spacing:.2em;color:#982138}
+.paint-day h1{font:bold 5.65vw/.99 Georgia,serif;letter-spacing:-.055em;margin:1.6vw 0 2vw;color:#142849}
+.paint-day em{color:#a61d36}
+.paint-day p{font:bold clamp(18px,1.8vw,40px)/1.25 Arial,sans-serif;color:#142849;margin:0 0 1.8vw}
+.paint-day a{display:inline-block;background:#922037;color:white;border-radius:30px;padding:13px 25px;font:bold 16px Arial,sans-serif}
+.paint-day a:hover{background:#142849}
+.paint-day figure{margin:0;width:57%;position:absolute;right:0;bottom:0}
+.paint-day figure:before{content:"";position:absolute;inset:7% -16% -65% 2%;border-radius:50%;background:#ffc84c;transform:rotate(-12deg);z-index:-1}
+.paint-day img{display:block;width:100%;height:auto}
+.paint-day svg{position:absolute;width:17%;left:33%;top:5%}
+@media(max-width:760px){.paint-day{display:block;text-align:center}.paint-day article{width:auto;margin:0;padding:34px 8px 0}.paint-day h1{font-size:clamp(44px,13vw,72px);margin:14px 0 16px}.paint-day p{margin-bottom:16px}.paint-day figure{position:relative;width:100%;margin-top:8px}.paint-day svg{left:80%;top:2%}}
+.paint-day{background:radial-gradient(circle at 2% 9%,#ff685b 0 1%,transparent 1.1%),radial-gradient(circle at 29% 88%,#17bcae 0 .65%,transparent .7%),radial-gradient(circle at 53% 8%,#ffb21d 0 1%,transparent 1.1%),radial-gradient(circle at 95% 10%,#ff4883 0 1.1%,transparent 1.2%),linear-gradient(110deg,#fff6db 15%,#fffdf2 40%,#8ceaf2 85%)}
+.paint-day figure:before{inset:30% -26% -66% 17%;background:#ffdc45;box-shadow:0 0 0 2vw #ff8b37,0 0 0 4vw #f34374,0 0 0 6vw #784cd2,0 0 0 8vw #12bcb7}
+.paint-day small{background:#ffdc45;color:#182755;display:inline-block;padding:7px 15px;transform:rotate(-3deg);border-radius:6px}
+.paint-day em{color:#cc205d}
+.paint-day a{background:#163785}
+.paint-day p{color:#006666}
+.paint-day img{filter:brightness(1.025) saturate(1.07) drop-shadow(0 -3px 0 white)}
+.paint-day figure:after{content:"";position:absolute;top:3%;left:4%;width:1vw;height:1vw;border-radius:50%;background:#ff5d48;box-shadow:-2vw 2vw #ffb312,1vw 3vw #7855da,4vw -1vw #06a8ab}
+@media(max-width:760px){.paint-day figure:before{inset:27% -15% -58% 6%}.paint-day figure{margin-top:24px}.paint-day{background:linear-gradient(#fff6db 40%,#94f2ff)}}
+                `}</style>
+                <svg viewBox="0 0 210 152" fill="none" aria-hidden="true">
+                    <path d="M6 101q59 22 69-11c9-28-39-14-13 7s65-7 80-43" stroke="#216e79" strokeWidth="3" strokeDasharray="6 7"/>
+                    <path d="M102 40L197 8l-41 71-13-29z" fill="#138782"/>
+                    <path d="M143 50l54-42-47 56-12 9z" fill="#0d445c"/>
+                </svg>
+                <article>
+                    <small>ADMISSIONS</small>
+                    <h1>Little Hands.<br/><em>Big Dreams.</em></h1>
+                    <p>Registration Opens Soon</p>
+                    <Link to="/contact">Enquire Now ↗</Link>
+                </article>
+                <figure><img src="/images/home/painted-hands.webp" alt="Seven pupils showing their colourful painted hands" fetchPriority="high" /></figure>
             </section>
 
             <section className="bg-red-800 py-12 bg-[url('/images/overlay.png')] bg-cover bg-center bg-blend-overlay">
