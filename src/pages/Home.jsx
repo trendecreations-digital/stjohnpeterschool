@@ -280,12 +280,11 @@ export default function Home() {
                             </h3>
                         </div>
                         <div className="flex justify-center items-center">
-                            <img
-                                loading="lazy"
-                                src="/images/home/13.png"
-                                alt="Infrastructure"
-                                className="w-full max-w-md md:max-w-lg lg:max-w-xl h-auto object-contain"
-                            />
+                            <div className="mt-5 grid w-full max-w-xl grid-cols-2 gap-3">
+                                <img loading="lazy" src="/images/home/digital-classroom.webp" alt="Teacher using a digital board in class" className="col-span-2 aspect-[5/2] w-full rounded-2xl object-cover shadow-md" />
+                                <img loading="lazy" src="/images/home/science-lab.webp" alt="Students conducting a science practical" className="aspect-[3/2] w-full rounded-2xl object-cover shadow-md" />
+                                <img loading="lazy" src="/images/home/computer-lab.webp" alt="Teacher helping a student in the computer lab" className="aspect-[3/2] w-full rounded-2xl object-cover shadow-md" />
+                            </div>
                         </div>
                     </div>
                 </div>
