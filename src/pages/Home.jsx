@@ -27,6 +27,16 @@ function Counter({ end, label }) {
 }
 
 export default function Home() {
+    const hero = React.useRef(null);
+    React.useLayoutEffect(() => {
+        const header = document.querySelector("header");
+        if (!header) return;
+        const measure = () => hero.current?.style.setProperty("--school-header", header.offsetHeight + "px");
+        measure();
+        const observer = new ResizeObserver(measure);
+        observer.observe(header);
+        return () => observer.disconnect();
+    }, []);
     const [current, setCurrent] = useState(0);
 
     const reviews = [
@@ -61,7 +71,7 @@ export default function Home() {
                 notificationDelay={5}
             />
             {/* Hero Section */}
-            <section className="paint-day" aria-label="School admissions">
+            <section ref={hero} className="paint-day" aria-label="School admissions">
                 <style>{`
 .paint-day{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;background:linear-gradient(115deg,#fffbf1 28%,#fff0cd);color:#152949}
 .paint-day article{position:relative;z-index:1;margin:5vw 0 5vw 6%;width:39%}
@@ -85,6 +95,12 @@ export default function Home() {
 .paint-day img{filter:brightness(1.025) saturate(1.07) drop-shadow(0 -3px 0 white)}
 .paint-day figure:after{content:"";position:absolute;top:3%;left:4%;width:1vw;height:1vw;border-radius:50%;background:#ff5d48;box-shadow:-2vw 2vw #ffb312,1vw 3vw #7855da,4vw -1vw #06a8ab}
 @media(max-width:760px){.paint-day figure:before{inset:27% -15% -58% 6%}.paint-day figure{margin-top:24px}.paint-day{background:linear-gradient(#fff6db 40%,#94f2ff)}}
+@media(min-width:761px){
+.paint-day{--available:calc(100dvh - var(--school-header,100px));min-height:var(--available)}
+.paint-day article{margin-block:18px}
+.paint-day h1{font-size:min(5.65vw,13dvh);margin-block:min(1.6vw,3dvh)}
+.paint-day figure{width:min(59%,calc(var(--available) * 1.6))}
+}
                 `}</style>
                 <svg viewBox="0 0 210 152" fill="none" aria-hidden="true">
                     <path d="M6 101q59 22 69-11c9-28-39-14-13 7s65-7 80-43" stroke="#216e79" strokeWidth="3" strokeDasharray="6 7"/>
@@ -97,7 +113,7 @@ export default function Home() {
                     <p>Registration Opens Soon</p>
                     <Link to="/contact">Enquire Now ↗</Link>
                 </article>
-                <figure><img src="/images/home/painted-hands.webp" alt="Seven pupils showing their colourful painted hands" fetchPriority="high" /></figure>
+                <figure><img src="/images/home/painted-hands.webp" alt="Seven pupils showing their colourful painted hands" width="1080" height="720" loading="eager" fetchPriority="high" /></figure>
             </section>
 
             <section className="bg-red-800 py-12 bg-[url('/images/overlay.png')] bg-cover bg-center bg-blend-overlay">
