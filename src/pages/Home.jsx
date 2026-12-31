@@ -101,7 +101,21 @@ export default function Home() {
 .paint-day h1{font-size:min(5.2vw,12dvh);margin-block:min(1.6vw,3dvh)}
 .paint-day figure{width:min(59%,calc(var(--available) * 1.6))}
 }
-                .paint-day{background:#fff9d9;min-height:0}.paint-day figure:before,.paint-day figure:after,.paint-day svg{display:none}.paint-day img{filter:none;mask-image:linear-gradient(90deg,transparent,#000 7%)}.paint-day em{color:#005850}.paint-day article{margin-block:3vw}.paint-day figure{width:58%}.paint-day p{font-size:clamp(16px,1.55vw,26px)}@media(max-width:760px){.paint-day figure{width:100%}.paint-day img{mask-image:none}}`}</style>
+                .paint-day{background:#fff9d9;min-height:0}.paint-day figure:before,.paint-day figure:after,.paint-day svg{display:none}.paint-day img{filter:none;mask-image:linear-gradient(90deg,transparent,#000 7%)}.paint-day em{color:#005850}.paint-day article{margin-block:3vw}.paint-day figure{width:58%}.paint-day p{font-size:clamp(16px,1.55vw,26px)}@media(max-width:760px){.paint-day figure{width:100%}.paint-day img{mask-image:none}}.paint-day{min-height:calc(100vh - var(--school-header,80px));min-height:calc(100dvh - var(--school-header,80px))}
+@media(min-width:761px){
+.paint-day figure{width:65%;height:100%;display:flex;align-items:flex-end}
+.paint-day img{height:100%;object-fit:contain;object-position:right bottom;mask-image:linear-gradient(90deg,transparent,#000 8%),linear-gradient(transparent,#000 8%);mask-composite:intersect}
+.paint-day article{margin:1.5vh 0 1.5vh 4%;width:34%}
+.paint-day h1{font-size:min(5.2vw,11dvh)}
+}
+@media(max-width:760px),(max-aspect-ratio:6/5) and (orientation:portrait){
+.paint-day{display:flex;flex-direction:column;text-align:center}
+.paint-day article{width:100%;margin:auto;padding:2vh 4px}
+.paint-day h1{font-size:min(12vw,8dvh);margin:2vh 0}
+.paint-day figure{position:relative;width:100%;height:auto;margin:0}
+.paint-day img{height:auto;mask-image:linear-gradient(transparent,#000 8%)}
+}
+`}</style>
                 <svg viewBox="0 0 210 152" fill="none" aria-hidden="true">
                     <path d="M6 101q59 22 69-11c9-28-39-14-13 7s65-7 80-43" stroke="#216e79" strokeWidth="3" strokeDasharray="6 7"/>
                     <path d="M102 40L197 8l-41 71-13-29z" fill="#138782"/>
