@@ -85,9 +85,9 @@ export default function Home() {
 .paint-day figure:before{content:"";position:absolute;inset:7% -16% -65% 2%;border-radius:50%;background:#ffc84c;transform:rotate(-12deg);z-index:-1}
 .paint-day img{display:block;width:100%;height:auto}
 .paint-day svg{position:absolute;width:17%;left:33%;top:5%}
-@media(max-width:760px){.paint-day{display:block;text-align:center}.paint-day article{width:auto;margin:0;padding:34px 8px 0}.paint-day h1{font-size:clamp(44px,13vw,72px);margin:14px 0 16px}.paint-day p{margin-bottom:16px}.paint-day figure{position:relative;width:100%;margin-top:8px}.paint-day svg{left:80%;top:2%}}
+@media(max-width:760px){.paint-day{display:block;text-align:center}.paint-day article{width:auto;margin:0;padding:34px 8px 0}.paint-day h1{font-size:clamp(32px,12vw,72px);margin:14px 0 16px}.paint-day p{margin-bottom:16px}.paint-day figure{position:relative;width:100%;margin-top:8px}.paint-day svg{left:80%;top:2%}}
 .paint-day{background:radial-gradient(circle at 2% 9%,#ff685b 0 1%,transparent 1.1%),radial-gradient(circle at 29% 88%,#17bcae 0 .65%,transparent .7%),radial-gradient(circle at 53% 8%,#ffb21d 0 1%,transparent 1.1%),radial-gradient(circle at 95% 10%,#ff4883 0 1.1%,transparent 1.2%),linear-gradient(110deg,#fff6db 15%,#fffdf2 40%,#8ceaf2 85%)}
-.paint-day figure:before{inset:30% -26% -66% 17%;background:#ffdc45;box-shadow:0 0 0 2vw #ff8b37,0 0 0 4vw #f34374,0 0 0 6vw #784cd2,0 0 0 8vw #12bcb7}
+.paint-day figure:before{inset:30% -26% -66% 17%;background:linear-gradient(125deg,#bee6cb,#76cece);box-shadow:none}
 .paint-day small{background:#ffdc45;color:#182755;display:inline-block;padding:7px 15px;transform:rotate(-3deg);border-radius:6px}
 .paint-day em{color:#cc205d}
 .paint-day a{background:#163785}
@@ -98,7 +98,7 @@ export default function Home() {
 @media(min-width:761px){
 .paint-day{--available:calc(100dvh - var(--school-header,100px));min-height:var(--available)}
 .paint-day article{margin-block:18px}
-.paint-day h1{font-size:min(5.65vw,13dvh);margin-block:min(1.6vw,3dvh)}
+.paint-day h1{font-size:min(5.2vw,12dvh);margin-block:min(1.6vw,3dvh)}
 .paint-day figure{width:min(59%,calc(var(--available) * 1.6))}
 }
                 `}</style>
@@ -109,8 +109,8 @@ export default function Home() {
                 </svg>
                 <article>
                     <small>ADMISSIONS</small>
-                    <h1>Little Hands.<br/><em>Big Dreams.</em></h1>
-                    <p>Registration Opens Soon</p>
+                    <h1>Registration<br/><em>Starts Soon</em></h1>
+                    
                     <Link to="/contact">Enquire Now ↗</Link>
                 </article>
                 <figure><img src="/images/home/painted-hands.webp" alt="Seven pupils showing their colourful painted hands" width="1080" height="720" loading="eager" fetchPriority="high" /></figure>
@@ -194,13 +194,13 @@ export default function Home() {
                         </h2>
                     </div>
                     <div className="flex justify-center items-center">
-                        <img
+                        <div className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tr-[4rem] rounded-bl-[4rem] rounded-2xl" style={{overflow:"hidden",background:"radial-gradient(circle at 84% 12%,#ffce61 0 6%,transparent 6.2%),radial-gradient(circle at 8% 90%,#70cabe 0 24%,transparent 24.3%),linear-gradient(140deg,#fff1cf,#ffceab)"}}><img
                             loading={"lazy"}
                             src="/images/home/primary-letters.webp"
                             alt="Children learning with colourful alphabet letters"
                             width="1080" height="720"
-                            className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tr-[4rem] rounded-bl-[4rem] rounded-2xl"
-                        />
+                            style={{width:"100%",height:"auto",clipPath:"polygon(0.00% 76.5%,6.67% 76.5%,6.33% 66%,7.67% 57.5%,10.00% 54.5%,13.33% 52.5%,14.00% 50%,10.67% 41.5%,12.00% 41%,11.67% 35%,12.67% 31.5%,15.67% 28.5%,19.33% 28%,22.00% 29.5%,24.00% 33%,24.00% 41%,25.00% 41.5%,21.67% 50.5%,26.00% 52%,28.67% 55.5%,32.00% 71.5%,31.33% 73.5%,34.33% 74%,40.00% 73.5%,42.33% 71%,40.33% 67%,40.00% 57.5%,41.33% 55%,45.33% 52.5%,42.67% 40%,42.67% 36.5%,44.33% 32.5%,48.00% 30%,51.67% 31%,54.33% 35%,55.00% 43%,52.00% 52%,56.67% 54%,59.00% 66%,57.00% 73.5%,66.00% 73.5%,71.00% 70.5%,72.00% 56%,74.33% 52%,79.00% 48%,77.00% 41%,75.67% 31.5%,77.00% 26%,80.33% 22%,84.67% 21.5%,88.33% 24.5%,90.00% 29%,90.00% 35.5%,89.00% 40.5%,86.67% 46.5%,92.33% 50.5%,94.67% 56.5%,96.00% 76%,100.00% 76.5%,100.00% 100%,0.00% 100%)"}}
+                        /></div>
                     </div>
                 </div>
             </section>
@@ -219,13 +219,13 @@ export default function Home() {
                         </h2>
                     </div>
                     <div className="flex justify-center items-center">
-                        <img
+                        <div className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tl-[4rem] rounded-br-[4rem] rounded-2xl" style={{overflow:"hidden",background:"radial-gradient(circle at 84% 12%,#ffce61 0 6%,transparent 6.2%),radial-gradient(circle at 8% 90%,#70cabe 0 24%,transparent 24.3%),linear-gradient(140deg,#b5dafc,#e5f8ff)"}}><img
                             loading={"lazy"}
                             src="/images/home/secondary-students.webp"
                             alt="Four secondary students with textbooks"
                             width="1080" height="720"
-                            className="w-full max-w-xl h-auto border-4 border-white shadow-xl rounded-tl-[4rem] rounded-br-[4rem] rounded-2xl"
-                        />
+                            style={{width:"100%",height:"auto",clipPath:"polygon(20.00% 100%,18.67% 85.5%,16.00% 84.5%,15.00% 64%,15.00% 52.5%,13.33% 51.5%,15.33% 40.5%,16.67% 38.5%,21.00% 36%,21.67% 34%,20.00% 28%,20.33% 22.5%,22.00% 19.5%,25.33% 18.5%,28.00% 20.5%,28.67% 29%,26.67% 35%,36.33% 38%,34.67% 32.5%,35.00% 28.5%,37.33% 24.5%,40.33% 24%,42.67% 26%,43.33% 34%,42.00% 39%,50.33% 44%,53.33% 40.5%,56.33% 39.5%,55.67% 36%,54.67% 34%,54.67% 28.5%,56.33% 24.5%,59.67% 23%,62.67% 25%,63.33% 28%,63.00% 35%,61.33% 38.5%,62.67% 41%,64.67% 35.5%,67.67% 33%,67.33% 30%,65.00% 26.5%,63.67% 17.5%,65.67% 14%,68.33% 13%,70.67% 14%,73.00% 22%,72.00% 28%,79.00% 33.5%,80.67% 37.5%,82.33% 47%,82.00% 47.5%,82.67% 58%,82.00% 72%,81.67% 100%,75.67% 100%,74.00% 83.5%,73.67% 100%,65.00% 100%,65.00% 87%,63.33% 84.5%,63.00% 100%,53.67% 100%,52.00% 69%,50.33% 68%,49.33% 83.5%,46.33% 86.5%,46.33% 100%,32.33% 100%,31.67% 81.5%,31.33% 100%,25.67% 100%,25.00% 83%,24.67% 100%)"}}
+                        /></div>
                     </div>
                 </div>
                 <div className="flex py-8 items-center">
