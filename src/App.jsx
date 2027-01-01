@@ -41,8 +41,8 @@ body,#root{background:white;color:var(--red)}
 #root :where([class*="text-"],p,h1,h2,h3,h4,em,small,a,li,span){color:inherit!important}
 #root :is(header,footer,.bg-red-800,.bg-red-500,.paint-day a,.paint-day small,#sjp-senior,#sjp-history,[class*="whatsapp-button"]){background:var(--red)!important;color:white!important}
 #root :is(.bg-white,.bg-gray-50,.bg-school-white,input,textarea,select){background:white!important;color:var(--red)!important}
-#root :is(.paint-day,#sjp-primary,#sjp-campus,#sjp-history>div,.bg-school-secondary){background:var(--ivory)!important;color:var(--red)!important}
-#root :is(.paint-day,#sjp-campus){background-image:linear-gradient(#f5e4c9f5,#f5e4c9f5),url('/images/overlay.png')!important;background-size:620px!important}
+#root :is(#sjp-primary,#sjp-campus,#sjp-history>div,.bg-school-secondary){background:var(--ivory)!important;color:var(--red)!important}
+#root :is(#sjp-campus){background-image:linear-gradient(#f5e4c9f5,#f5e4c9f5),url('/images/overlay.png')!important;background-size:620px!important}
 #root header .bg-yellow-400{background:var(--ivory)!important}
 #root header a:hover{text-decoration:underline;text-underline-offset:6px}
 #root [class*="shadow"]{box-shadow:0 5px 18px #991b1b14!important}
@@ -114,6 +114,19 @@ body,#root{background:white;color:var(--red)}
 #root header>.max-w-7xl{max-width:100%}
 #root footer{padding-inline:4vw}
 }
+#root section.paint-day{color:var(--red)!important}
+@media(min-width:600px) and (max-width:1366px){
+#root footer{padding:0}
+#root footer>div:first-child{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:36px 4vw;gap:3vw;align-items:center}
+#root footer>div:first-child>div{width:100%;min-width:0}
+#root footer>div:first-child>div:first-child img{width:clamp(56px,8vw,90px);height:auto;flex:none}
+#root footer>div:first-child>div:first-child span{font-size:clamp(17px,2.1vw,24px)}
+#root footer p{font-size:16px;text-align:left;max-width:42ch}
+#root footer .bg-gray-50{padding:clamp(16px,2.3vw,32px)}
+#root footer li{font-size:16px;line-height:1.55;gap:10px}
+#root footer>div:last-child{justify-content:center;text-align:center;padding:20px 80px;gap:10px 30px}
+}
+@media(min-width:600px) and (max-width:739px){#root footer>div:first-child{grid-template-columns:1fr}#root footer p{max-width:none}}
 `}</style>
 
             <MemoHeader />
