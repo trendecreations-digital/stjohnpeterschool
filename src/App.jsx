@@ -73,6 +73,47 @@ body,#root{background:white;color:var(--red)}
 #root #sjp-history>div>div:last-child{flex:1;min-width:0}
 #root :is(#sjp-history,#sjp-primary,#sjp-senior,#sjp-campus) p{font-size:clamp(17px,1.08vw,24px)}
 }
+#root :is(img,video,iframe,form,input,textarea,select){max-width:100%}
+#root :is(.grid,.flex)>*{min-width:0}
+#root :is(p,li,h1,h2,h3,footer a){overflow-wrap:anywhere}
+#root header .w-64{width:auto}
+#root header>div:first-child>a{flex-shrink:0}
+@media(max-width:1279px){
+#root header>div:first-child>.hidden{display:none}
+#root header>div:first-child>button{display:grid;place-items:center;min-width:44px;min-height:44px}
+#root header>div.bg-school-white{display:block;position:absolute;width:100%;top:100%;background:white!important;color:var(--red)!important}
+#root header .max-h-64{max-height:calc(100dvh - 90px);overflow-y:auto}
+#root header .max-h-0{visibility:hidden}
+#root header .bg-school-white a{display:grid;place-items:center;width:100%;min-height:44px;margin:0}
+#root footer{padding-inline:4vw}
+#root footer>.flex{flex-wrap:wrap;gap:24px}
+}
+@media(max-width:1023px){
+#root :is(#sjp-primary,#sjp-senior,#sjp-campus>div){display:flex;flex-direction:column}
+#root :is(#sjp-primary,#sjp-campus>div){flex-direction:column-reverse}
+#root :is(#sjp-primary,#sjp-senior,#sjp-campus) .max-w-xl{max-width:100%;width:100%}
+#root .paint-day{display:flex;flex-direction:column;text-align:center}
+#root .paint-day article{width:100%;margin:0;padding:32px 4vw 12px}
+#root .paint-day figure{position:relative;width:100%;height:auto;margin:0}
+#root .paint-day img{height:auto;width:100%;object-fit:contain}
+#root .paint-day h1{font-size:clamp(34px,11vw,70px)}
+#root :is(input,textarea,select){font-size:16px}
+}
+@media(max-width:600px){
+#root header>div:first-child{padding:10px 3vw}
+#root header>div:first-child>a{flex-shrink:1;gap:7px}
+#root header img{width:42px;height:42px}
+#root header :is(h1,h2,p){font-size:clamp(13px,4vw,18px);line-height:1.25}
+#root section:not(.paint-day){padding-inline:4vw}
+#root section h2{font-size:clamp(23px,6.8vw,32px)}
+#root section .px-8{padding-inline:16px}
+#root footer{padding-inline:5vw}
+}
+@media(min-width:1280px){
+#root :is(.max-w-6xl,.max-w-7xl,.container){max-width:92vw}
+#root header>.max-w-7xl{max-width:100%}
+#root footer{padding-inline:4vw}
+}
 `}</style>
 
             <MemoHeader />
