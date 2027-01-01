@@ -12,7 +12,7 @@ const MemoHeader = memo(Header);
 const MemoFooter = memo(Footer);
 
 // Lazy-loaded static pages (route-based splitting)
-const Home = lazy(() => import("./pages/Home.jsx"));
+const Home = lazy(() => import("./SJP-Next/Home.jsx"));
 const AboutPage = lazy(() => import("./pages/About.jsx"));
 const CurriculumPage = lazy(() => import("./pages/Curriculum.jsx"));
 const InfrastructurePage = lazy(() => import("./pages/Infrastructure.jsx"));
