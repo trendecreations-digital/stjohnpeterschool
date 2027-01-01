@@ -127,6 +127,13 @@ body,#root{background:white;color:var(--red)}
 #root footer>div:last-child{justify-content:center;text-align:center;padding:20px 80px;gap:10px 30px}
 }
 @media(min-width:600px) and (max-width:739px){#root footer>div:first-child{grid-template-columns:1fr}#root footer p{max-width:none}}
+#root header>div:first-child>a img{width:clamp(52px,13vw,76px);height:auto;aspect-ratio:1;flex:none}
+#root header>div:first-child>a h1{font:800 clamp(18px,5.55vw,31px)/1.1 Georgia,serif;letter-spacing:-.025em;white-space:nowrap}
+#root header>div:first-child>a h2{margin-top:4px;font:600 clamp(14px,4vw,20px)/1.15 system-ui,sans-serif;letter-spacing:.025em;white-space:nowrap}
+@media(min-width:1280px) and (max-width:1439px){#root header>div:first-child>a h1{font-size:26px}#root header>div:first-child>a img{width:68px}#root header nav a{font-size:13px}}
+#root footer>div:first-child>div:first-child>.flex img{width:clamp(58px,10vw,108px);height:auto;flex:none}
+#root footer>div:first-child>div:first-child>.flex span{font:600 clamp(14px,2vw,21px)/1.3 system-ui,sans-serif;letter-spacing:0}
+#root footer>div:first-child>div:first-child>.flex span::first-line{font:800 clamp(18px,2.65vw,32px)/1.25 Georgia,serif}
 `}</style>
 
             <MemoHeader />
