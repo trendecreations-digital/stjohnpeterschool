@@ -29,6 +29,14 @@ export default function App() {
     return (
         <BrowserRouter>
             <ScrollToTop />
+            <style>{`
+            #root {font-family:"Segoe UI",system-ui,sans-serif}
+            #root :is(h1,h2){font-family:Cambria,Georgia,serif;letter-spacing:-.025em;line-height:1.13;text-transform:none}
+            #root :is(h3,p,li,nav){font-family:"Segoe UI",system-ui,sans-serif}
+            #root p{line-height:1.7}
+            #root header nav{column-gap:clamp(12px,1.45vw,28px)}
+            #root nav a{letter-spacing:.015em}
+            `}</style>
 
             <MemoHeader />
 
