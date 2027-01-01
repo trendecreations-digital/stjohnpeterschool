@@ -36,7 +36,31 @@ export default function App() {
             #root p{line-height:1.7}
             #root header nav{column-gap:clamp(12px,1.45vw,28px)}
             #root nav a{letter-spacing:.015em}
-            `}</style>
+            :root{--red:#991b1b;--ivory:#f5e4c9;--white:#fff}
+body,#root{background:white;color:var(--red)}
+#root :where([class*="text-"],p,h1,h2,h3,h4,em,small,a,li,span){color:inherit!important}
+#root :is(header,footer,.bg-red-800,.bg-red-500,.paint-day a,.paint-day small,#sjp-senior,#sjp-history,[class*="whatsapp-button"]){background:var(--red)!important;color:white!important}
+#root :is(.bg-white,.bg-gray-50,.bg-school-white,input,textarea,select){background:white!important;color:var(--red)!important}
+#root :is(.paint-day,#sjp-primary,#sjp-campus,#sjp-history>div,.bg-school-secondary){background:var(--ivory)!important;color:var(--red)!important}
+#root :is(.paint-day,#sjp-campus){background-image:linear-gradient(#f5e4c9f5,#f5e4c9f5),url('/images/overlay.png')!important;background-size:620px!important}
+#root header .bg-yellow-400{background:var(--ivory)!important}
+#root header a:hover{text-decoration:underline;text-underline-offset:6px}
+#root [class*="shadow"]{box-shadow:0 5px 18px #991b1b14!important}
+#root :is(.bg-gray-50,.bg-white,#sjp-history>div,section div[class*="shadow"],section img.rounded-2xl,.paint-day a,section button){transition:translate .23s ease,box-shadow .23s ease,scale .25s ease}
+@media(hover:hover) and (pointer:fine){
+#root :is(#sjp-history>div,section div[class*="shadow"],section img.rounded-2xl,.paint-day a,section button):is(:hover,:focus-visible){box-shadow:0 16px 32px #991b1b38!important}
+}
+@media(prefers-reduced-motion:no-preference){
+@supports(animation-timeline:view()){
+@keyframes sjpReveal{from{opacity:.2;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+#root section:not(.paint-day)>div:not(.fixed){animation:sjpReveal linear both;animation-timeline:view();animation-range:entry 0% entry 24%}
+}
+@media(hover:hover) and (pointer:fine){
+#root :is(#sjp-history>div,section div[class*="shadow"],.paint-day a,section button):hover{translate:0 -5px}
+#root section img.rounded-2xl:hover{scale:1.025}
+}}
+@media(prefers-reduced-motion:reduce){#root *{transition:none!important;animation:none!important}}
+`}</style>
 
             <MemoHeader />
 
