@@ -60,6 +60,19 @@ body,#root{background:white;color:var(--red)}
 #root section img.rounded-2xl:hover{scale:1.025}
 }}
 @media(prefers-reduced-motion:reduce){#root *{transition:none!important;animation:none!important}}
+@media(min-width:1280px){
+#root{--edge:4vw!important;width:100%;max-width:none;padding-inline:0}
+#root header>.max-w-7xl{max-width:none;padding-inline:4vw}
+#root section>.max-w-7xl,#root footer .max-w-7xl{max-width:92vw}
+#root .paint-day article{width:39%;margin-left:4vw}
+#root .paint-day h1{font-size:5.25vw}
+#root .paint-day figure{right:0;width:57%;height:100%}
+#root .paint-day{min-height:29vw}
+#root :is(#sjp-primary,#sjp-senior,#sjp-campus) .max-w-xl{max-width:100%}
+#root #sjp-history>div>div:first-child{width:22%}
+#root #sjp-history>div>div:last-child{flex:1;min-width:0}
+#root :is(#sjp-history,#sjp-primary,#sjp-senior,#sjp-campus) p{font-size:clamp(17px,1.08vw,24px)}
+}
 `}</style>
 
             <MemoHeader />
